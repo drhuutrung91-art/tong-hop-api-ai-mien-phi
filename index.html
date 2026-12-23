@@ -221,10 +221,11 @@ footer p{margin:0}
       <a href="#dv-12zx">12ZX ≈400 units</a>
       <a href="#dv-a6api">A6API 10 triệu token/ngày</a>
       <a href="#dv-100milionseek">100milionseek 100 triệu token</a>
+      <a href="#dv-openany">OpenAny model free theo khung giờ</a>
     </div>
     <div class="stats">
-      <div class="stat"><div class="num">$1.750</div><div class="lbl">Credit USD ngày đầu, cộng từ 7 dịch vụ</div></div>
-      <div class="stat"><div class="num">20</div><div class="lbl">Dịch vụ có chương trình giới thiệu</div></div>
+      <div class="stat"><div class="num">$1.750,10</div><div class="lbl">Credit USD ngày đầu, cộng từ 8 dịch vụ</div></div>
+      <div class="stat"><div class="num">21</div><div class="lbl">Dịch vụ có chương trình giới thiệu</div></div>
       <div class="stat"><div class="num">≈$300<small>/ngày</small></div><div class="lbl">Điểm danh cao nhất (Jarvis)</div></div>
       <div class="stat"><div class="num">9</div><div class="lbl">Dịch vụ có điểm danh mỗi ngày</div></div>
     </div>
@@ -246,7 +247,7 @@ footer p{margin:0}
 <section id="so-sanh">
   <div class="wrap">
     <h2>So sánh nhanh</h2>
-    <p class="sub">7 dịch vụ đầu (nền xanh) đã có link đăng ký sẵn. Bấm tên để xem cách nhận.</p>
+    <p class="sub">8 dịch vụ đầu (nền xanh) đã có link đăng ký sẵn. Bấm tên để xem cách nhận.</p>
     <div class="tablecard">
       <table>
         <thead><tr><th>Dịch vụ</th><th>Ngày đầu</th><th>Mỗi ngày</th><th>Điều kiện</th></tr></thead>
@@ -259,7 +260,7 @@ footer p{margin:0}
 <section id="danh-sach">
   <div class="wrap">
     <h2>Danh sách dịch vụ</h2>
-    <p class="sub">Ưu tiên 7 dịch vụ đã có link giới thiệu ở đầu. Các dịch vụ còn lại xếp phía dưới.</p>
+    <p class="sub">Ưu tiên 8 dịch vụ đã có link giới thiệu ở đầu. Các dịch vụ còn lại xếp phía dưới.</p>
 
     <div class="toolbar">
       <div class="search">
@@ -489,6 +490,30 @@ var SERVICES = [
   alert:"⚠️ Lưu ý: nội dung gửi qua có thể được dùng làm dữ liệu huấn luyện — chỉ dùng nội dung không nhạy cảm.",
   warn:"Giới hạn 5 request/phút, 5 song song. Codex không dùng trực tiếp, Claude Code cần proxy. Token cấp một lần, không phải USD.",
   urls:[["Base URL (OpenAI)","https://100milionseek.top/v1"]],
+  tools:[], telegram:false, checkin:false
+},
+{
+  name:"OpenAny", slug:"openany", type:"usd", typeLabel:"USD",
+  ref:"https://openany.si/?ref=vcvpkwsgvqbl", refCode:"vcvpkwsgvqbl",
+  ctaLabel:"Đăng ký OpenAny nhận $0.10 + model free",
+  intro:"Model Qwen3.8 27B Abliterated miễn phí theo khung giờ, chuẩn OpenAI cho OpenCode/Hermes.",
+  first:"$0.10 + model free theo khung giờ", firstNote:"ngày đầu", firstVal:0.1, dailyVal:0,
+  breakdown:[
+    "Đăng ký bằng email: tặng $0.10 credit",
+    "Model huihui-ai/huihui-qwen3.8-27b-abliterated (Qwen3.8 27B Abliterated qua Trueopen) dùng miễn phí, không cần nạp, trong khung giờ bên dưới",
+    "Giới thiệu bạn bè: được tới 5% số tiền họ nạp"
+  ],
+  daily:"Model free theo khung giờ UTC: thứ 2–thứ 5 và Chủ nhật cả ngày, thứ 6 tới 16:00 UTC (23:00 giờ Việt Nam); thứ 7 không free",
+  dailyShort:"Free theo khung giờ UTC",
+  condition:"Đăng ký bằng email. Thứ 7 không có khung free.",
+  condShort:"Đăng ký email, thứ 7 không free",
+  steps:[
+    "Bấm nút đăng ký bên dưới — link đã kèm mã vcvpkwsgvqbl, đừng xóa. Đăng ký bằng email để nhận $0.10 credit.",
+    "Xác minh email, vào dashboard tạo API key.",
+    "Điền key + base URL bên dưới vào OpenCode/Hermes (chuẩn OpenAI /v1/chat/completions), chọn model huihui-ai/huihui-qwen3.8-27b-abliterated."
+  ],
+  warn:"Ngoài khung giờ free, model có thể bị tính phí — kiểm tra giá trước khi gọi, nhất là thứ 7. $0.10 credit chỉ đủ test vài lượt gọi.",
+  urls:[["Base URL (OpenAI)","https://api.openany.si/v1"]],
   tools:[], telegram:false, checkin:false
 },
 {
