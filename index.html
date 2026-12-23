@@ -220,10 +220,11 @@ footer p{margin:0}
       <a href="#dv-agentrouter">AgentRouter $175 ngày đầu</a>
       <a href="#dv-12zx">12ZX ≈400 units</a>
       <a href="#dv-a6api">A6API 10 triệu token/ngày</a>
+      <a href="#dv-100milionseek">100milionseek 100 triệu token</a>
     </div>
     <div class="stats">
       <div class="stat"><div class="num">$1.750</div><div class="lbl">Credit USD ngày đầu, cộng từ 7 dịch vụ</div></div>
-      <div class="stat"><div class="num">19</div><div class="lbl">Dịch vụ có chương trình giới thiệu</div></div>
+      <div class="stat"><div class="num">20</div><div class="lbl">Dịch vụ có chương trình giới thiệu</div></div>
       <div class="stat"><div class="num">≈$300<small>/ngày</small></div><div class="lbl">Điểm danh cao nhất (Jarvis)</div></div>
       <div class="stat"><div class="num">9</div><div class="lbl">Dịch vụ có điểm danh mỗi ngày</div></div>
     </div>
@@ -245,7 +246,7 @@ footer p{margin:0}
 <section id="so-sanh">
   <div class="wrap">
     <h2>So sánh nhanh</h2>
-    <p class="sub">6 dịch vụ đầu (nền xanh) đã có link đăng ký sẵn. Bấm tên để xem cách nhận.</p>
+    <p class="sub">7 dịch vụ đầu (nền xanh) đã có link đăng ký sẵn. Bấm tên để xem cách nhận.</p>
     <div class="tablecard">
       <table>
         <thead><tr><th>Dịch vụ</th><th>Ngày đầu</th><th>Mỗi ngày</th><th>Điều kiện</th></tr></thead>
@@ -258,7 +259,7 @@ footer p{margin:0}
 <section id="danh-sach">
   <div class="wrap">
     <h2>Danh sách dịch vụ</h2>
-    <p class="sub">Ưu tiên 6 dịch vụ đã có link giới thiệu ở đầu. Các dịch vụ còn lại xếp phía dưới.</p>
+    <p class="sub">Ưu tiên 7 dịch vụ đã có link giới thiệu ở đầu. Các dịch vụ còn lại xếp phía dưới.</p>
 
     <div class="toolbar">
       <div class="search">
@@ -464,6 +465,31 @@ var SERVICES = [
   warn:"Token miễn phí là hạn mức riêng, không phải USD và không quy đổi được. Hỗ trợ /v1/chat/completions, /v1/responses, Claude /v1/messages và Gemini /v1beta. Giá model trả phí do trang tự công bố rất thấp — kiểm tra số dư thực tế sau khi gọi thử.",
   urls:[["Base URL cho Claude Code","https://api-a6api.asia"],["Base URL cho Codex / OpenAI","https://api-a6api.asia/v1"]],
   tools:["Claude Code","Codex"], telegram:false, checkin:true
+},
+{
+  name:"100milionseek", slug:"100milionseek", type:"other", typeLabel:"Token",
+  ref:"https://100milionseek.top/?ref=yhnggjgr", refCode:"yhnggjgr",
+  ctaLabel:"Đăng ký 100milionseek nhận 100 triệu token",
+  intro:"100 triệu token DeepSeek miễn phí một lần, chuẩn OpenAI cho OpenCode/Hermes.",
+  first:"100 triệu token", firstNote:"một lần duy nhất", firstVal:0, dailyVal:0,
+  breakdown:[
+    "Đăng ký bằng email: 100 triệu token cấp một lần, không nạp lại hằng ngày",
+    "Model deepseek-v4.1-flash-free, context 198K, không cần thẻ",
+    "Bạn bè đăng ký qua link và liên kết trong 14 ngày: cả hai thêm 25 triệu token"
+  ],
+  daily:"Không nạp lại — dùng hết 100 triệu token là hết",
+  dailyShort:"Không nạp lại",
+  condition:"Email, không cần thẻ. Sau đăng ký bắt buộc liên kết GitHub (tài khoản trên 30 ngày) hoặc Telegram mới dùng tiếp được.",
+  condShort:"Email + liên kết GitHub/Telegram",
+  steps:[
+    "Bấm nút đăng ký bên dưới — link đã kèm mã yhnggjgr, đừng xóa. Đăng ký bằng email để nhận 100 triệu token.",
+    "Liên kết GitHub (tài khoản trên 30 ngày) hoặc Telegram để dùng tiếp, lưu API key ngay.",
+    "Điền key + base URL bên dưới vào OpenCode/Hermes (chuẩn OpenAI /v1/chat/completions)."
+  ],
+  alert:"⚠️ Lưu ý: nội dung gửi qua có thể được dùng làm dữ liệu huấn luyện — chỉ dùng nội dung không nhạy cảm.",
+  warn:"Giới hạn 5 request/phút, 5 song song. Codex không dùng trực tiếp, Claude Code cần proxy. Token cấp một lần, không phải USD.",
+  urls:[["Base URL (OpenAI)","https://100milionseek.top/v1"]],
+  tools:[], telegram:false, checkin:false
 },
 {
   name:"FileMMO", slug:"filemmo", type:"usd", typeLabel:"USD",
