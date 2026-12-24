@@ -222,10 +222,11 @@ footer p{margin:0}
       <a href="#dv-a6api">A6API 10 triệu token/ngày</a>
       <a href="#dv-100milionseek">100milionseek 100 triệu token</a>
       <a href="#dv-openany">OpenAny model free theo khung giờ</a>
+      <a href="#dv-xkiro">xKiro 30M token thưởng</a>
     </div>
     <div class="stats">
       <div class="stat"><div class="num">$1.750,10</div><div class="lbl">Credit USD ngày đầu, cộng từ 8 dịch vụ</div></div>
-      <div class="stat"><div class="num">20</div><div class="lbl">Dịch vụ có chương trình giới thiệu</div></div>
+      <div class="stat"><div class="num">21</div><div class="lbl">Dịch vụ có chương trình giới thiệu</div></div>
       <div class="stat"><div class="num">≈$300<small>/ngày</small></div><div class="lbl">Điểm danh cao nhất (Jarvis)</div></div>
       <div class="stat"><div class="num">8</div><div class="lbl">Dịch vụ có điểm danh mỗi ngày</div></div>
     </div>
@@ -247,7 +248,7 @@ footer p{margin:0}
 <section id="so-sanh">
   <div class="wrap">
     <h2>So sánh nhanh</h2>
-    <p class="sub">8 dịch vụ đầu (nền xanh) đã có link đăng ký sẵn. Bấm tên để xem cách nhận.</p>
+    <p class="sub">9 dịch vụ đầu (nền xanh) đã có link đăng ký sẵn. Bấm tên để xem cách nhận.</p>
     <div class="tablecard">
       <table>
         <thead><tr><th>Dịch vụ</th><th>Ngày đầu</th><th>Mỗi ngày</th><th>Điều kiện</th></tr></thead>
@@ -260,7 +261,7 @@ footer p{margin:0}
 <section id="danh-sach">
   <div class="wrap">
     <h2>Danh sách dịch vụ</h2>
-    <p class="sub">Ưu tiên 8 dịch vụ đã có link giới thiệu ở đầu. Các dịch vụ còn lại xếp phía dưới.</p>
+    <p class="sub">Ưu tiên 9 dịch vụ đã có link giới thiệu ở đầu. Các dịch vụ còn lại xếp phía dưới.</p>
 
     <div class="toolbar">
       <div class="search">
@@ -515,6 +516,30 @@ var SERVICES = [
   warn:"Ngoài khung giờ free, model có thể bị tính phí — kiểm tra giá trước khi gọi, nhất là thứ 7. $0.10 credit chỉ đủ test vài lượt gọi.",
   urls:[["Base URL (OpenAI)","https://api.openany.si/v1"]],
   tools:[], telegram:false, checkin:false
+},
+{
+  name:"xKiro", slug:"xkiro", type:"other", typeLabel:"Token",
+  ref:"https://xkiro.com/ref/QAD8XUP", refCode:"QAD8XUP",
+  ctaLabel:"Đăng ký xKiro nhận 30M token thưởng",
+  intro:"Hạn mức token miễn phí mỗi ngày, xác thực Telegram nhận thêm 30M token. Model: claude-opus-4-8, gpt-5.6-sol, grok-4.5, claude-sonnet-5, deepseek-v4-flash, glm-5.2, kimi-k2.7-code…",
+  first:"30M token thưởng", firstNote:"khi xác thực Telegram", firstVal:0, dailyVal:0,
+  breakdown:[
+    "Đăng ký bằng email: hạn mức token miễn phí 500K/ngày, tự reset",
+    "Xác thực Telegram: nhận +30M token thưởng và nhân đôi hạn mức lên 1M token/ngày"
+  ],
+  daily:"500K token/ngày tự reset; sau khi xác thực Telegram: 1M token/ngày",
+  dailyShort:"500K–1M token/ngày",
+  condition:"Đăng ký bằng email. Xác thực Telegram để nhận +30M token thưởng và nhân đôi hạn mức hằng ngày.",
+  condShort:"Email + xác thực Telegram",
+  steps:[
+    "Bấm nút đăng ký bên dưới — link đã kèm mã QAD8XUP, đừng xóa. Đăng ký bằng email.",
+    "Xác thực email để kích hoạt tài khoản.",
+    "Xác thực Telegram để nhận +30M token thưởng và nâng hạn mức lên 1M token/ngày.",
+    "Tạo API key, điền key + base URL bên dưới vào công cụ (OpenAI-compatible hoặc Anthropic-compatible)."
+  ],
+  warn:"Token là hạn mức riêng của xKiro, không phải USD và không quy đổi được. Kiểm tra hạn mức và hạn dùng token thưởng trong dashboard sau khi đăng ký.",
+  urls:[["Base URL (OpenAI-compatible)","https://api.xkiro.com/v1"],["Base URL (Anthropic-compatible)","https://api.xkiro.com"]],
+  tools:["Claude Code","Codex"], telegram:false, checkin:false
 },
 {
   name:"FileMMO", slug:"filemmo", type:"usd", typeLabel:"USD",
