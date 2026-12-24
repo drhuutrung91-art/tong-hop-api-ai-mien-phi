@@ -225,11 +225,11 @@ footer p{margin:0}
     </div>
     <div class="stats">
       <div class="stat"><div class="num">$1.750,10</div><div class="lbl">Credit USD ngày đầu, cộng từ 8 dịch vụ</div></div>
-      <div class="stat"><div class="num">21</div><div class="lbl">Dịch vụ có chương trình giới thiệu</div></div>
+      <div class="stat"><div class="num">20</div><div class="lbl">Dịch vụ có chương trình giới thiệu</div></div>
       <div class="stat"><div class="num">≈$300<small>/ngày</small></div><div class="lbl">Điểm danh cao nhất (Jarvis)</div></div>
-      <div class="stat"><div class="num">9</div><div class="lbl">Dịch vụ có điểm danh mỗi ngày</div></div>
+      <div class="stat"><div class="num">8</div><div class="lbl">Dịch vụ có điểm danh mỗi ngày</div></div>
     </div>
-    <p class="snapshot">Cập nhật <b>23/12/2026</b>. “Ngày đầu” = thưởng đăng ký + giới thiệu + điểm danh lần đầu. Chỉ credit USD mới cộng vào tổng trên; site units, điểm, ¥, token ghi riêng. Mức thưởng có thể thay đổi bất cứ lúc nào.</p>
+    <p class="snapshot">Cập nhật <b>24/12/2026</b>. “Ngày đầu” = thưởng đăng ký + giới thiệu + điểm danh lần đầu. Chỉ credit USD mới cộng vào tổng trên; site units, điểm, token ghi riêng. Mức thưởng có thể thay đổi bất cứ lúc nào.</p>
   </div>
 </header>
 
@@ -327,7 +327,7 @@ footer p{margin:0}
     <div class="notice">
       <h2>Lưu ý chung</h2>
       <ul>
-        <li>Credit là số dư nội bộ, <b>không phải tiền mặt</b>. Site units, điểm, ¥, token <b>không phải USD</b>.</li>
+        <li>Credit là số dư nội bộ, <b>không phải tiền mặt</b>. Site units, điểm, token <b>không phải USD</b>.</li>
         <li>Mức thưởng có thể đổi hoặc hết bất cứ lúc nào. Đăng ký xong kiểm tra số dư thực tế ngay.</li>
         <li>Không gửi khóa bí mật, dữ liệu riêng tư hay mã nguồn công ty qua gateway chưa rõ uy tín.</li>
         <li>Không đăng ký hàng loạt, không lạm dụng khuyến mãi, không bán lại credit.</li>
@@ -338,7 +338,7 @@ footer p{margin:0}
 
 <footer>
   <div class="wrap">
-    <p>Đăng ký qua link giới thiệu để nhận đúng mức thưởng người mới. Số liệu cập nhật 23/12/2026.</p>
+    <p>Đăng ký qua link giới thiệu để nhận đúng mức thưởng người mới. Số liệu cập nhật 24/12/2026.</p>
   </div>
 </footer>
 
@@ -651,23 +651,6 @@ var SERVICES = [
   warn:"800 units không cộng ngay khi đăng ký, chỉ sau lần gọi đầu tiên. Units không phải USD.",
   urls:[],
   tools:["Codex"], telegram:true, checkin:false
-},
-{
-  name:"Penguin Go", slug:"penguin-go", type:"other", typeLabel:"Nhân dân tệ (¥)",
-  intro:"Model Gemini, NanoBanana, DeepSeek. Số dư tính bằng ¥.",
-  first:"¥150", firstNote:"ngày đầu", firstVal:0, dailyVal:100,
-  breakdown:["Đăng ký: ¥10 chung + ¥40 riêng cho Gemini","Điểm danh lần đầu: ¥100"],
-  daily:"¥100/ngày khi điểm danh, làm mới 00:00 giờ Bắc Kinh",
-  dailyShort:"¥100/ngày",
-  condition:"Điện thoại/email, GitHub hoặc Watcha. Phải qua link giới thiệu, không có ô nhập mã thủ công.",
-  condShort:"Điện thoại/email/GitHub",
-  steps:[
-    "Mở link giới thiệu, giữ nguyên tham số invite, đăng nhập.",
-    "Kiểm tra ¥50 đã cộng, điểm danh thêm ¥100. Nhớ điểm danh mỗi ngày."
-  ],
-  warn:"¥ không phải USD (1 USD = 7 CNY). Kết nối trực tiếp Claude Code/Codex cần VIP hoặc được duyệt; mặc định dùng qua PenguinHarness.",
-  urls:[["Base URL cho Claude Code","https://go.penguin.ooo/api/anthropic"],["Base URL cho Codex","https://go.penguin.ooo/api/openai"]],
-  tools:["Claude Code","Codex"], telegram:false, checkin:true
 },
 {
   name:"ChatflowsAI", slug:"chatflowsai", type:"units", typeLabel:"Site units",
