@@ -294,11 +294,11 @@ footer{font-size:.97rem}
     </div>
     <div class="stats">
       <div class="stat"><div class="num">$2.638,10</div><div class="lbl">Credit USD ngày đầu, cộng từ 9 dịch vụ</div></div>
-      <div class="stat"><div class="num">23</div><div class="lbl">Dịch vụ có chương trình giới thiệu</div></div>
+      <div class="stat"><div class="num">24</div><div class="lbl">Dịch vụ có chương trình giới thiệu</div></div>
       <div class="stat"><div class="num">≈$300<small>/ngày</small></div><div class="lbl">Điểm danh cao nhất (Jarvis)</div></div>
-      <div class="stat"><div class="num">8</div><div class="lbl">Dịch vụ có điểm danh mỗi ngày</div></div>
+      <div class="stat"><div class="num">9</div><div class="lbl">Dịch vụ có điểm danh mỗi ngày</div></div>
     </div>
-    <p class="snapshot">Cập nhật <b>24/12/2026</b>. “Ngày đầu” = thưởng đăng ký + giới thiệu + điểm danh lần đầu. Chỉ credit USD mới cộng vào tổng trên; site units, điểm, token ghi riêng. Mức thưởng có thể thay đổi bất cứ lúc nào.</p>
+    <p class="snapshot">Cập nhật <b>27/12/2026</b>. “Ngày đầu” = thưởng đăng ký + giới thiệu + điểm danh lần đầu. Chỉ credit USD mới cộng vào tổng trên; site units, điểm, token và nhân dân tệ (¥) ghi riêng. Mức thưởng có thể thay đổi bất cứ lúc nào.</p>
   </div>
 </header>
 
@@ -396,7 +396,7 @@ footer{font-size:.97rem}
     <div class="notice">
       <h2>Lưu ý chung</h2>
       <ul>
-        <li>Credit là số dư nội bộ, <b>không phải tiền mặt</b>. Site units, điểm, token <b>không phải USD</b>.</li>
+        <li>Credit là số dư nội bộ, <b>không phải tiền mặt</b>. Site units, điểm, token và nhân dân tệ (¥) <b>không phải USD</b>.</li>
         <li>Mức thưởng có thể đổi hoặc hết bất cứ lúc nào. Đăng ký xong kiểm tra số dư thực tế ngay.</li>
         <li>Không gửi khóa bí mật, dữ liệu riêng tư hay mã nguồn công ty qua gateway chưa rõ uy tín.</li>
         <li>Không đăng ký hàng loạt, không lạm dụng khuyến mãi, không bán lại credit.</li>
@@ -407,7 +407,7 @@ footer{font-size:.97rem}
 
 <footer>
   <div class="wrap">
-    <p>Đăng ký qua link giới thiệu để nhận đúng mức thưởng người mới. Số liệu cập nhật 24/12/2026.</p>
+    <p>Đăng ký qua link giới thiệu để nhận đúng mức thưởng người mới. Số liệu cập nhật 27/12/2026.</p>
   </div>
 </footer>
 
@@ -656,6 +656,27 @@ var SERVICES = [
   warn:"Chat Completions (/v1/chat/completions) đã bị tắt: GPT/Codex phải gọi qua /v1/responses, Claude qua /v1/messages — vì vậy OmniAI không dùng trong chuỗi fallback-chat, để dùng riêng cho Codex. Không có tặng $1.000 khi đăng ký: khoản này chỉ mở khi chi tiêu đủ điều kiện đạt $200. Điểm danh $288/ngày đang tạm dừng nên chưa nhận được. Credit là số dư nội bộ, không rút thành tiền; kiểm tra số dư và điều kiện thưởng thực tế trong dashboard sau khi đăng ký.",
   urls:[["Base URL (Codex / Responses)","https://sub.omniai.cc/v1"],["Endpoint GPT/Codex","https://sub.omniai.cc/v1/responses"],["Endpoint Claude","https://sub.omniai.cc/v1/messages"]],
   tools:["Codex","Claude Code"], telegram:true, checkin:false
+},
+{
+  name:"LLMlux", slug:"llmlux", type:"other", typeLabel:"CNY (¥)",
+  intro:"Dịch vụ nạp tiền giá rẻ, thưởng miễn phí nhỏ. Hỗ trợ Anthropic + OpenAI, khoảng 310 model (Claude/GPT/Gemini/DeepSeek/GLM…).",
+  first:"¥0,6", firstNote:"ngày đầu", firstVal:0, dailyVal:0.1,
+  breakdown:[
+    "Đăng ký: ¥0,5",
+    "Điểm danh lần đầu: ¥0,1"
+  ],
+  daily:"¥0,1/ngày khi điểm danh, cộng dồn vào số dư",
+  dailyShort:"¥0,1/ngày",
+  condition:"Đăng ký bằng email + mã xác thực, hoặc Google.",
+  condShort:"Email hoặc Google",
+  steps:[
+    "Đăng ký bằng email + mã xác thực, hoặc Google.",
+    "Điểm danh lần đầu nhận ¥0,1 (cộng ¥0,5 đăng ký thành ¥0,6 ngày đầu), tạo API key.",
+    "Điền key + base URL bên dưới vào Claude Code hoặc Codex, chọn model rồi gọi thử."
+  ],
+  warn:"Số dư tính bằng nhân dân tệ (CNY), không phải USD — ¥0,6 ngày đầu và ¥0,1/ngày rất nhỏ, chủ yếu để dùng thử; muốn dùng nhiều cần nạp tiền. Kiểm tra giá model và số dư thực tế sau khi đăng ký.",
+  urls:[["Base URL cho Claude Code","https://llmlux.com"],["Base URL cho Codex / OpenAI","https://llmlux.com/v1"]],
+  tools:["Claude Code","Codex"], telegram:false, checkin:true
 },
 {
   name:"Inferaft", slug:"inferaft", type:"other", typeLabel:"Token miễn phí",
